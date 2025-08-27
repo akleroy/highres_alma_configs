@@ -1,0 +1,75 @@
+##########################################################################
+# MEASUREMENT SET FILE/INPUT KEY
+##########################################################################
+
+# Key to define files of input visibility data.
+
+# The pipeline begins with calibrated visibility data, which are
+# defined in this file. In this key, each measurement set (column 4)
+# is mapped to an individual target, project, array tag, and numerical
+# tag ('multiobs' suffix).
+ 
+# The syntax for the key is space or tab delimited:
+ 
+# Column 1: target name
+# Column 2: project tag
+# Column 3: science field name ("all" is fine)
+# Column 4: array tag (7m, C, etc.)
+# Column 5: observation number
+# Column 6: file with path relative to an ms_root
+
+# The paths are relative to ANY ms_root directory defined in the
+# master key.
+
+# The targets need to map to the target definitions, and the array
+# tags need to mesh with the config definitions.
+
+# The project tag should probably be the VLA or ALMA project code or
+# something similar.
+ 
+# PHANGS-ALMA examples:
+
+#circinus_1     2018.1.01321 	all  7m	  1	2018.1.01321.S/science_goal.uid___A001_X133d_X3c35/group.uid___A001_X133d_X3c36/member.uid___A001_X133d_X3c37/calibrated/uid___A002_Xd845af_Xa5a9.ms
+
+#circinus_2     2018.1.01321	all  7m	  2	2018.1.01321.S/science_goal.uid___A001_X133d_X3c2f/group.uid___A001_X133d_X3c30/member.uid___A001_X133d_X3c31/calibrated/uid___A002_Xd845af_Xab60.ms
+
+# #########################################
+# Band 7 2017 project
+# #########################################
+
+# Note same two MSes for the two sources, to be imaged separately.
+
+wlm_se_band7_2017	2017.1.00135.S	WLM-SE	12m	1	2017.1.00135.S/science_goal.uid___A001_X1296_X9bc/group.uid___A001_X1296_X9bd/member.uid___A001_X1296_X9be/calibrated/uid___A002_Xcf8586_X53d4.ms
+wlm_se_band7_2017	2017.1.00135.S	WLM-SE	12m	2	2017.1.00135.S/science_goal.uid___A001_X1296_X9bc/group.uid___A001_X1296_X9bd/member.uid___A001_X1296_X9be/calibrated/uid___A002_Xcfd24b_Xb467.ms
+
+wlm_nw_band7_2017	2017.1.00135.S	WLM-NW	12m	1	2017.1.00135.S/science_goal.uid___A001_X1296_X9bc/group.uid___A001_X1296_X9bd/member.uid___A001_X1296_X9be/calibrated/uid___A002_Xcf8586_X53d4.ms
+wlm_nw_band7_2017	2017.1.00135.S	WLM-NW	12m	2	2017.1.00135.S/science_goal.uid___A001_X1296_X9bc/group.uid___A001_X1296_X9bd/member.uid___A001_X1296_X9be/calibrated/uid___A002_Xcfd24b_Xb467.ms
+
+# #########################################
+# Band 6 2018 project
+# #########################################
+
+wlm_band6_2018		2018.1.00337.S	all	12m	1	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd5e44c_X1bf4.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	2	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd5e44c_X7bb4.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	3	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd5e44c_X8394.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	4	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd60a42_X3f1.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	5	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd60a42_Xfb8.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	6	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd61e68_X40b.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	7	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd61e68_X6bab.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	8	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd636e9_X7996.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	9	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd636e9_X7e08.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	10	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd659d4_X4c3.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	11	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd659d4_X84d.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	12	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd66794_Xd3.ms
+wlm_band6_2018		2018.1.00337.S	all	12m	13	2018.1.00337.S/science_goal.uid___A001_X133d_X474/group.uid___A001_X133d_X475/member.uid___A001_X133d_X476/calibrated/uid___A002_Xd66bb8_Xd3.ms
+
+# #########################################
+# Band 7 2019 project
+# #########################################
+
+wlm_band7_2019		2019.2.00055.S	all	7m	1	2019.2.00055.S/science_goal.uid___A001_X14c3_X313/group.uid___A001_X14c3_X314/member.uid___A001_X14c3_X315/calibrated/uid___A002_Xefbe69_X222.ms
+wlm_band7_2019		2019.2.00055.S	all	7m	2	2019.2.00055.S/science_goal.uid___A001_X14c3_X313/group.uid___A001_X14c3_X314/member.uid___A001_X14c3_X315/calibrated/uid___A002_Xefbe69_X8f2.ms
+wlm_band7_2019		2019.2.00055.S	all	7m	3	2019.2.00055.S/science_goal.uid___A001_X14c3_X313/group.uid___A001_X14c3_X314/member.uid___A001_X14c3_X315/calibrated/uid___A002_Xefc7b0_X2b51.ms
+wlm_band7_2019		2019.2.00055.S	all	7m	4	2019.2.00055.S/science_goal.uid___A001_X14c3_X313/group.uid___A001_X14c3_X314/member.uid___A001_X14c3_X315/calibrated/uid___A002_Xefc7b0_X31eb.ms
+
+
